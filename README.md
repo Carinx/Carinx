@@ -11,6 +11,7 @@
 <p align="center">
 <!-- https://github.com/anuraghazra/github-readme-stats -->
 <img align="center" width="400" src="https://github-readme-stats-eosin-kappa-73.vercel.app/api?username=Carinx&theme=transparent&show_icons=true&hide_border=true" />
+<img align="center" width="400" src="https://github-readme-stats-eosin-kappa-73.vercel.app/api/top-langs?username=Carinx&hide_title=true&hide_border=true&layout=compact" />
 <!-- https://github.com/DenverCoder1/github-readme-streak-stats -->
 <!-- <img align="center" width="400" src="https://streak-stats.demolab.com?user=Carinx&theme=transparent&hide_border=true&locale=zh_Hans&date_format=%5BY.%5Dn.j" /> -->
 <br/>
