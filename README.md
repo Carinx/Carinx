@@ -9,22 +9,29 @@
 </p>
 
 <p align="center">
-<!-- https://github.com/anuraghazra/github-readme-stats -->
-<img align="center" width="400" src="https://github-readme-stats-eosin-kappa-73.vercel.app/api?username=Carinx&theme=transparent&show_icons=true&hide_border=true" />
-<img align="center" width="400" src="https://github-readme-stats-eosin-kappa-73.vercel.app/api/top-langs?username=Carinx&hide_title=true&hide_border=true&layout=compact" />
+<!-- https://github.com/stats-organization/github-stats-extended -->
+<img align="center" width="400" src="https://github-stats-extended.vercel.app/api?username=Carinx&rank_icon=github&hide_title=true&show_icons=true&include_all_commits=true&theme=ambient_gradient&line_height=34" />
+<img align="center" width="400" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Carinx&hide_progress=true&langs_count=6&theme=ambient_gradient" />
+<br/>
+<br/>
+<br/>
+  
 <!-- https://github.com/DenverCoder1/github-readme-streak-stats -->
-<!-- <img align="center" width="400" src="https://streak-stats.demolab.com?user=Carinx&theme=transparent&hide_border=true&locale=zh_Hans&date_format=%5BY.%5Dn.j" /> -->
-<br/>
-<!-- https://github.com/Ashutosh00710/github-readme-activity-graph -->
-<img width="800" src="https://github-readme-activity-graph.vercel.app/graph?username=Carinx&theme=github-compact&hide_border=true&area=true" />
-<br/>
+<img align="center" src="https://streak-stats.demolab.com/?user=Carinx&theme=transparent&hide_border=true&short_numbers=true&mode=weekly" />
 
+<!-- https://github.com/Ashutosh00710/github-readme-activity-graph -->
+<img width="800" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Carinx&theme=gotham&bg_color=ffffff&area=true&hide_border=true&hide_title=true" />
+<br/>
+<br/>
 <!-- https://github.com/tandpfun/skill-icons -->
 <img align="center" src="https://skillicons.dev/icons?i=java,kotlin,go,py,html,css,js,nodejs,vue,ts,idea,jenkins,rabbitmq,redis,linux,maven,mysql,nginx,vim,postman,postgres,vim,md&theme=light" />
+<br/>
 </p>
 
 <!-- https://github.com/badges/shields -->
 <p align="center">
+<br/>
+<br/>
 <a href="https://github.com/Carinx"><img src="https://img.shields.io/badge/GitHub-Carinx-blue?logo=github" /></a>
 <!-- https://github.com/antonkomarev/github-profile-views-counter -->
 <img src="https://komarev.com/ghpvc/?username=Carinx&abbreviated=true&color=yellow" />
